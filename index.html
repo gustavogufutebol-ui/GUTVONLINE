@@ -94,13 +94,15 @@
         aspect-ratio: 2 / 3;
         object-fit: cover;
         border-radius: 12px;
+        filter: saturate(1.35) contrast(1.14) brightness(1.06);
       }
       .hero-shade {
         position: absolute; inset: 0;
         z-index: 1;
         background:
-          radial-gradient(900px 480px at 50% -10%, rgba(224, 30, 38, .30), transparent 60%),
-          linear-gradient(180deg, rgba(10, 8, 13, .93) 0%, rgba(10, 8, 13, .88) 55%, rgba(10, 8, 13, .94) 100%);
+          radial-gradient(900px 480px at 50% -10%, rgba(224, 30, 38, .22), transparent 60%),
+          radial-gradient(760px 560px at 50% 46%, rgba(10, 8, 13, .60), transparent 72%),
+          linear-gradient(180deg, rgba(10, 8, 13, .64) 0%, rgba(10, 8, 13, .40) 55%, rgba(10, 8, 13, .74) 100%);
       }
       .hero-inner {
         position: relative;
@@ -141,6 +143,7 @@
         line-height: 1.16;
         letter-spacing: -.01em;
         margin: 34px 0 30px;
+        text-shadow: 0 2px 20px rgba(0, 0, 0, .70), 0 1px 5px rgba(0, 0, 0, .85);
       }
       .hero h1 .line { display: block; }
       .hero .btn-primary { padding: 16px 30px; font-size: 1.06rem; }
@@ -149,6 +152,7 @@
         color: var(--hero-ink-2);
         font-weight: 700;
         font-size: 1rem;
+        text-shadow: 0 1px 10px rgba(0, 0, 0, .85), 0 1px 3px rgba(0, 0, 0, .9);
       }
       .hero-price strong { color: #ffffff; }
       .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
